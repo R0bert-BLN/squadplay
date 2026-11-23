@@ -1,0 +1,27 @@
+name: squadplay-dev
+
+services:
+  backend:
+    build: ./docker/backend
+    command: sleep infinity
+    working_dir: /workspaces/squadplay/backend
+    volumes:
+      - .:/workspaces/squadplay
+      - gomod:/go/pkg/mod
+
+  mobile:
+    build: ./docker/mobile
+    command: sleep infinity
+    network_mode: host
+    working_dir: /workspaces/squadplay/mobile
+    volumes:
+      - .:/workspaces/squadplay
+      - gradle:/home/dev/.gradle
+      - pub:/home/dev/.pub-cache
+      - android:/home/dev/.android
+
+volumes:
+  gomod:
+  gradle:
+  pub:
+  android:

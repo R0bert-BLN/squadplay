@@ -1,0 +1,14 @@
+{
+  "name": "squadplay-mobile",
+  "dockerComposeFile": ["../../compose.yaml"],
+  "service": "mobile",
+  "runServices": ["mobile"],
+  "workspaceFolder": "/workspaces/squadplay/mobile",
+  "remoteUser": "dev",
+  "postCreateCommand": "flutter doctor",
+  "customizations": {
+    "vscode": { 
+      "extensions": ["Dart-Code.flutter"]
+    }
+  }
+}
