@@ -1,0 +1,28 @@
+# Secrets and local overrides
+.env
+*.env
+!*.env.example
+*.local
+
+# Claude Code personal files
+CLAUDE.local.md
+.claude/
+CLAUDE.md
+.ai/
+
+# Go
+/backend/bin/
+/backend/coverage.out
+
+# Flutter / Dart
+/mobile/build/
+/mobile/.dart_tool/
+/mobile/.flutter-plugins
+/mobile/.flutter-plugins-dependencies
+/mobile/android/.gradle/
+/mobile/android/local.properties
+/mobile/ios/Pods/
+
+# Editors / OS
+.idea/
+.DS_Store
