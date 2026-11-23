@@ -6,7 +6,6 @@ Community app for amateur football: teams, friendly matches, competitions, chat 
 | --- | --- |
 | `backend/` | Go 1.27 modular monolith, PostgreSQL |
 | `mobile/` | Flutter 3.47, Riverpod 3, go_router |
-| `api/` | OpenAPI 3.1 contract |
 
 Shared services (Postgres, Traefik, Zitadel, …) come from the separate `infra` repository.
 
