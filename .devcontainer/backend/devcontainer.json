@@ -5,15 +5,10 @@
   "runServices": ["backend"],
   "workspaceFolder": "/workspaces/squadplay/backend",
   "remoteUser": "dev",
-  "features": {
-    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": { 
-      "moby": false 
-    }
-  },
   "postCreateCommand": "go version",
   "customizations": {
-    "vscode": { 
-        "extensions": ["golang.go"]
+    "vscode": {
+      "extensions": ["golang.go"]
     }
   }
 }

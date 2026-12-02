@@ -8,6 +8,13 @@ services:
     volumes:
       - .:/workspaces/squadplay
       - gomod:/go/pkg/mod
+    networks: [edge, data]
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.squadplay-api.entrypoints=web
+      - traefik.http.routers.squadplay-api.rule=Host(`api.squadplay.${DOMAIN:?set DOMAIN in .env}`)
+      - traefik.http.routers.squadplay-api.middlewares=public@file
+      - traefik.http.services.squadplay-api.loadbalancer.server.port=8080
 
   mobile:
     build: ./docker/mobile
@@ -25,3 +32,11 @@ volumes:
   gradle:
   pub:
   android:
+
+networks:
+  edge: 
+    name: edge
+    external: true
+  data:
+    name: data
+    external: true
